@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loïc Villeronce — Chef de Projet Digital & Business Developer</title>
+  <meta name="description" content="Portfolio officiel de Loïc Villeronce, Chef de projet digital & Business Developer (TJM 450 €/j). Co-pilotage business, Accompagnement 1-to-1, Programme Tremplin, refonte web (Ciné Cascade, Groupe SGS), branding (DayColis) & média.">
+  <meta name="keywords" content="Loïc Villeronce, Chef de projet digital, Business Developer, Accompagnement 1-to-1, Co-pilotage, Programme Tremplin, DayColis, Ciné Cascade, Groupe SGS, Association CERF, Paris, TJM 450">
+  <meta property="og:title" content="Loïc Villeronce — Chef de Projet Digital & Business Developer">
+  <meta property="og:description" content="Co-pilotage business, Accompagnement 1-to-1, Programme Tremplin, refonte web & développement de projets digitaux. Disponible pour missions à 450€/j.">
+  <meta property="og:type" content="website">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-dot"></span>LV
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" data-fr="À propos" data-en="About">À propos</a></li>
+        <li><a href="#services" data-fr="Services & Offres" data-en="Services & Packages">Services & Offres</a></li>
+        <li><a href="#copilotage-story" data-fr="Co-Pilotage & 1-to-1" data-en="Co-Piloting & 1-to-1">Co-Pilotage & 1-to-1</a></li>
+        <li><a href="#project" data-fr="Réalisations & Case Study" data-en="Projects & Case Study">Réalisations & Case Study</a></li>
+        <li><a href="#ecosystem" data-fr="Écosystème" data-en="Ecosystem">Écosystème</a></li>
+        <li><a href="#contact" class="nav-cta" data-fr="Proposer une Mission" data-en="Hire Me">Proposer une Mission</a></li>
+        <li>
+          <button class="lang-toggle" id="lang-btn">
+            <i class="fa-solid fa-globe"></i> <span id="lang-label">EN</span>
+          </button>
+        </li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge animate-in">
+        <span class="badge-dot"></span>
+        <span data-fr="Statut : DISPONIBLE | TJM : 450 €/jour | Paris / Remote" data-en="Status: AVAILABLE | Daily Rate: €450/day | Paris / Remote">Statut : DISPONIBLE | TJM : 450 €/jour | Paris / Remote</span>
+      </div>
+      <h1 class="hero-title animate-in delay-1">
+        <span data-fr="Chef de Projet Digital &" data-en="Digital Project Manager &">Chef de Projet Digital &</span><br>
+        <span class="gradient-text" data-fr="Business Developer" data-en="Business Developer">Business Developer</span>
+      </h1>
+      <p class="hero-subtitle animate-in delay-2">
+        <strong>Loïc Villeronce</strong> | <span data-fr="Co-pilotage business, Accompagnement 1-to-1, Programme Tremplin & Refonte Web — de l'idée au terrain." data-en="Business co-piloting, 1-on-1 mentorship, Tremplin program & Web redesign — from strategy to execution.">Co-pilotage business, Accompagnement 1-to-1, Programme Tremplin & Refonte Web — de l'idée au terrain.</span><br>
+        <span data-fr="J'aide les dirigeants et entrepreneurs à éliminer leurs blocages opérationnels, libérer leur temps et accélérer leurs ventes." data-en="Helping founders and business owners solve operational bottlenecks, free up time, and scale revenue.">J'aide les dirigeants et entrepreneurs à éliminer leurs blocages opérationnels, libérer leur temps et accélérer leurs ventes.</span>
+      </p>
+      <div class="hero-actions animate-in delay-3">
+        <a href="#copilotage-story" class="btn btn-primary">
+          <i class="fa-solid fa-user-gear"></i>
+          <span data-fr="Découvrir le Co-Pilotage & 1-to-1" data-en="Discover 1-on-1 & Co-Piloting">Découvrir le Co-Pilotage & 1-to-1</span>
+        </a>
+        <a href="https://calendly.com/domtomconnect/30min" target="_blank" class="btn btn-secondary">
+          <i class="fa-solid fa-calendar-check"></i>
+          <span data-fr="Réserver un Diagnostic Gratuit (30 min)" data-en="Book a 30-min Free Call">Réserver un Diagnostic Gratuit (30 min)</span>
+        </a>
+      </div>
+      <div class="hero-stats animate-in delay-4">
+        <div class="stat">
+          <span class="stat-num" data-target="450">0</span><span class="stat-suffix">€</span>
+          <span class="stat-label" data-fr="Tarif Journalier (TJM)" data-en="Daily Rate (TJM)">Tarif Journalier (TJM)</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="4">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label" data-fr="Projets & Co-Fondations" data-en="Live Client Projects">Projets & Co-Fondations</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="100">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label" data-fr="Pragmatique & Orienté Résultats" data-en="Results & Execution Driven">Pragmatique & Orienté Résultats</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT & MULTI-AXIS SKILLS -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-label" data-fr="Profil & Domaines d'Intervention" data-en="Background & Expertise">Profil & Domaines d'Intervention</div>
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="avatar-wrapper">
+            <div class="avatar-ring"></div>
+            <div class="avatar-inner">
+              <span class="avatar-initials">LV</span>
+            </div>
+            <div class="avatar-glow"></div>
+          </div>
+          <div class="about-tags">
+            <span class="tag"><i class="fa-solid fa-location-dot"></i> Paris / Remote</span>
+            <span class="tag"><i class="fa-solid fa-user-check"></i> Chef de Projet Certifié</span>
+            <a href="https://www.linkedin.com/in/lo%C3%AFc-villeronce/" target="_blank" class="tag tag-link">
+              <i class="fa-brands fa-linkedin"></i> Profil LinkedIn
+            </a>
+          </div>
+        </div>
+        <div class="about-right">
+          <h2 class="section-title">
+            <span data-fr="Co-pilotage business &" data-en="Business co-piloting &">Co-pilotage business &</span><br>
+            <span class="gradient-text" data-fr="Accélération de projets." data-en="Project acceleration.">Accélération de projets.</span>
+          </h2>
+          <p class="about-text" data-fr="Je suis <strong>Loïc Villeronce</strong>, Chef de projet digital et Business Developer. J'accompagne les dirigeants, entrepreneurs et structures ambitieuses via le <strong>Co-Pilotage Business</strong>, l'<strong>Accompagnement 1-to-1</strong> et le <strong>Programme Tremplin</strong> pour structurer leurs projets, lever les blocages opérationnels et accélérer leur rentabilité." data-en="I am <strong>Loïc Villeronce</strong>, Digital Project Manager and Business Developer. I support founders, executives, and ambitious teams through <strong>Business Co-Piloting</strong>, <strong>1-on-1 Mentorship</strong>, and the <strong>Tremplin Acceleration Program</strong> to structure ventures, resolve bottlenecks, and scale revenue.">
+            Je suis <strong>Loïc Villeronce</strong>, Chef de projet digital et Business Developer. J'accompagne les dirigeants, entrepreneurs et structures ambitieuses via le <strong>Co-Pilotage Business</strong>, l'<strong>Accompagnement 1-to-1</strong> et le <strong>Programme Tremplin</strong> pour structurer leurs projets, lever les blocages opérationnels et accélérer leur rentabilité.
+          </p>
+          <p class="about-text" data-fr="Mon rôle est d'apporter de la clarté et du gain de temps afin que vous puissiez vous concentrer à 100% sur la vente. Mes réalisations récentes incluent la co-structuration et le branding de <strong>DayColis</strong> (logo & affiche), la refonte web et vidéo de <strong>Ciné Cascade</strong>, la refonte web du <strong>Groupe SGS</strong>, la stratégie de l'<strong>Association CERF</strong>, et le lancement de <strong>DomTom Connect</strong> (App mobile <strong>DTC Pulse v2.0</strong>)." data-en="My role is to bring clarity and save you valuable time so you can focus entirely on sales and revenue. Recent projects include co-structuring and branding <strong>DayColis</strong> (official logo & print flyer), leading web redesign & video editing for <strong>Ciné Cascade</strong>, web redesign for <strong>Groupe SGS</strong>, comms strategy for <strong>Association CERF</strong>, and founding <strong>DomTom Connect</strong> (<strong>DTC Pulse v2.0</strong> app).">
+            Mon rôle est d'apporter de la clarté et du gain de temps afin que vous puissiez vous concentrer à 100% sur la vente. Mes réalisations récentes incluent la co-structuration et le branding de <strong>DayColis</strong> (logo & affiche), la refonte web et vidéo de <strong>Ciné Cascade</strong>, la refonte web du <strong>Groupe SGS</strong>, la stratégie de l'<strong>Association CERF</strong>, et le lancement de <strong>DomTom Connect</strong> (App mobile <strong>DTC Pulse v2.0</strong>).
+          </p>
+
+          <!-- 4 Core Skill Axes -->
+          <div class="skills-grid">
+            <div class="skill-item"><i class="fa-solid fa-user-gear"></i><span data-fr="Accompagnement 1-to-1 & Co-Pilotage" data-en="1-on-1 Mentorship & Co-Piloting">Accompagnement 1-to-1 & Co-Pilotage</span></div>
+            <div class="skill-item"><i class="fa-solid fa-rocket"></i><span data-fr="Programme Tremplin (Lancement & Accélération)" data-en="Tremplin Acceleration Program">Programme Tremplin (Lancement & Accélération)</span></div>
+            <div class="skill-item"><i class="fa-solid fa-list-check"></i><span data-fr="Gestion de Projet Digital & Refonte Web" data-en="Digital Project Management & Web Redesign">Gestion de Projet Digital & Refonte Web</span></div>
+            <div class="skill-item"><i class="fa-solid fa-palette"></i><span data-fr="Branding, Logo & Visual Design (DayColis)" data-en="Branding, Logo & Print Design (DayColis)">Branding, Logo & Visual Design (DayColis)</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES & OFFERS WITH ALL 7 CARDS INCLUDING 1-TO-1 -->
+  <section id="services" class="section section-dark">
+    <div class="container">
+      <div class="section-label" data-fr="Services & Modes d'Intervention" data-en="Services & Engagement Formats">Services & Modes d'Intervention</div>
+      <h2 class="section-title text-center"><span data-fr="Des formules sur-mesure pour votre" data-en="Tailored packages for your">Des formules sur-mesure pour votre</span> <span class="gradient-text" data-fr="Croissance" data-en="Growth">Croissance</span></h2>
+      <p class="section-desc text-center" data-fr="Que vous recherchiez un Co-Pilotage Business, un Accompagnement 1-to-1, le Programme Tremplin, une mission TJM (450 €/j) ou un Forfait Création." data-en="Whether you seek Business Co-Piloting, 1-on-1 Mentorship, the Tremplin Program, day-rate PM (€450/day), or fixed-price packages.">
+        Que vous recherchiez un Co-Pilotage Business, un Accompagnement 1-to-1, le Programme Tremplin, une mission TJM (450 €/j) ou un Forfait Création.
+      </p>
+      <div class="services-grid">
+
+        <!-- OFFER 1: CO-PILOTAGE BUSINESS -->
+        <div class="service-card featured">
+          <div class="service-badge" data-fr="Sur Devis / Forfait" data-en="Custom / Retainer">Sur Devis / Forfait</div>
+          <div class="service-icon-wrap"><i class="fa-solid fa-handshake-angle"></i></div>
+          <h3 data-fr="Co-Pilotage Business & Opérationnel" data-en="Business Co-Piloting & Operations">Co-Pilotage Business & Opérationnel</h3>
+          <p data-fr="Un accompagnement aux côtés du dirigeant pour résoudre vos blocages opérationnels, optimiser votre organisation et vous libérer du temps afin de vous concentrer à 100% sur la vente." data-en="Hands-on co-piloting alongside executives to eliminate operational bottlenecks, streamline workflows, save time, and focus 100% on sales and revenue.">
+            Un accompagnement aux côtés du dirigeant pour résoudre vos blocages opérationnels, optimiser votre organisation et vous libérer du temps afin de vous concentrer à 100% sur la vente.
+          </p>
+          <a href="copilotage.html" class="btn btn-primary btn-full" style="margin-top: 16px; justify-content: center;">
+            <span data-fr="Découvrir le Co-Pilotage" data-en="Explore Co-Piloting">Découvrir le Co-Pilotage</span> <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- OFFER 2: ACCOMPAGNEMENT 1-TO-1 -->
+        <div class="service-card featured">
+          <div class="service-badge" data-fr="Sur Devis / 1-to-1" data-en="Custom 1-on-1">Sur Devis / 1-to-1</div>
+          <div class="service-icon-wrap"><i class="fa-solid fa-user-gear"></i></div>
+          <h3 data-fr="Accompagnement 1-to-1 Sur-Mesure" data-en="Tailored 1-on-1 Mentorship">Accompagnement 1-to-1 Sur-Mesure</h3>
+          <p data-fr="Suivi individuel et coaching stratégique personnalisé pour dirigeants et fondateurs : déblocage des freins, structuration de vos offres et plan d'exécution chirurgical." data-en="Personalized 1-on-1 executive coaching and strategic advisory: overcoming blockers, structuring offers, and executing targeted action plans.">
+            Suivi individuel et coaching stratégique personnalisé pour dirigeants et fondateurs : déblocage des freins, structuration de vos offres et plan d'exécution chirurgical.
+          </p>
+          <a href="one-on-one.html" class="btn btn-primary btn-full" style="margin-top: 16px; justify-content: center;">
+            <span data-fr="Découvrir l'Accompagnement 1-to-1" data-en="Explore 1-on-1 Mentorship">Découvrir l'Accompagnement 1-to-1</span> <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- OFFER 3: PROGRAMME TREMPLIN -->
+        <div class="service-card featured">
+          <div class="service-badge" data-fr="Sur Devis / Package (1 An)" data-en="Custom Package (1 Year)">Sur Devis / Package (1 An)</div>
+          <div class="service-icon-wrap"><i class="fa-solid fa-rocket"></i></div>
+          <h3 data-fr="Programme Tremplin (Accélération 1 An)" data-en="Tremplin Program (1-Year Acceleration)">Programme Tremplin (Accélération 1 An)</h3>
+          <p data-fr="Un programme complet sur 1 an pour passer de l'idée au marché : coaching 1-to-1, sessions groupées, masterclasses exclusives et présence directe dans le cambouis." data-en="A 1-year acceleration program to take your project from vision to market: 1-on-1 coaching, group sessions, masterclasses, and hands-on execution.">
+            Un programme complet sur 1 an pour passer de l'idée au marché : coaching 1-to-1, sessions groupées, masterclasses exclusives et présence directe dans le cambouis.
+          </p>
+          <a href="tremplin.html" class="btn btn-primary btn-full" style="margin-top: 16px; justify-content: center;">
+            <span data-fr="Découvrir le Programme Tremplin (1 An)" data-en="Explore Tremplin Program">Découvrir le Programme Tremplin (1 An)</span> <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- OFFER 4: GESTION DE PROJET DIGITAL & REFONTE WEB -->
+        <div class="service-card">
+          <div class="service-badge" data-fr="450 € / jour" data-en="€450 / day">450 € / jour</div>
+          <div class="service-icon-wrap"><i class="fa-solid fa-diagram-project"></i></div>
+          <h3 data-fr="Gestion de Projet Digital & Refonte Web" data-en="Digital Project Management & Web Redesign">Gestion de Projet Digital & Refonte Web</h3>
+          <p data-fr="Cadrage complet, planification agile, refonte ergonomique de votre site internet (ex : Ciné Cascade, Groupe SGS) et suivi de livraison sur-mesure." data-en="Full project scoping, agile roadmap, UX website redesign (e.g. Ciné Cascade, Groupe SGS), and tailored project delivery.">
+            Cadrage complet, planification agile, refonte ergonomique de votre site internet (ex : Ciné Cascade, Groupe SGS) et suivi de livraison sur-mesure.
+          </p>
+          <a href="#contact" class="service-link">
+            <span data-fr="Proposer une Mission TJM" data-en="Hire for Mission">Proposer une Mission TJM</span> <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- OFFER 5: BRANDING, LOGO & SUPPORTS MARKETING -->
+        <div class="service-card">
+          <div class="service-badge" data-fr="Forfait dès 600 €" data-en="From €600">Forfait dès 600 €</div>
+          <div class="service-icon-wrap"><i class="fa-solid fa-paint-brush"></i></div>
+          <h3 data-fr="Branding, Logo & Identité Visuelle" data-en="Branding, Logo & Visual Identity">Branding, Logo & Identité Visuelle</h3>
+          <p data-fr="Création d'identité visuelle de marque (Logo officiel, charte graphique), affiches print et supports promotionnels (ex : DayColis, CERF)." data-en="Brand visual identity creation (Official logo, brand guidelines), print posters, and marketing collaterals (e.g. DayColis, CERF).">
+            Création d'identité visuelle de marque (Logo officiel, charte graphique), affiches print et supports promotionnels (ex : DayColis, CERF).
+          </p>
+          <a href="#contact" class="service-link">
+            <span data-fr="Créer votre Identité" data-en="Build Your Brand">Créer votre Identité</span> <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- OFFER 6: MONTAGE VIDÉO, INTERVIEWS & REELS -->
+        <div class="service-card">
+          <div class="service-badge" data-fr="Forfait dès 450 €" data-en="From €450">Forfait dès 450 €</div>
+          <div class="service-icon-wrap"><i class="fa-solid fa-clapperboard"></i></div>
+          <h3 data-fr="Montage Vidéo, Interviews & Reels" data-en="Video Editing, Interviews & Reels">Montage Vidéo, Interviews & Reels</h3>
+          <p data-fr="Montage de reels dynamiques pour réseaux sociaux (Instagram/TikTok), interviews vidéo et stratégie de contenu média (ex : Ciné Cascade)." data-en="Dynamic short-form video reel editing for Instagram/TikTok, video interviews, and content strategy (e.g. Ciné Cascade).">
+            Montage de reels dynamiques pour réseaux sociaux (Instagram/TikTok), interviews vidéo et stratégie de contenu média (ex : Ciné Cascade).
+          </p>
+          <a href="#contact" class="service-link">
+            <span data-fr="Booster votre Contenu Vidéo" data-en="Boost Video Content">Booster votre Contenu Vidéo</span> <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- OFFER 7: DIAGNOSTIC STRATÉGIQUE (30 MIN OFFERTES) -->
+        <div class="service-card">
+          <div class="service-badge" data-fr="OFFERT" data-en="FREE">OFFERT</div>
+          <div class="service-icon-wrap"><i class="fa-solid fa-calculator"></i></div>
+          <h3 data-fr="Diagnostic Stratégique (30 min Offertes)" data-en="Free 30-min Project Assessment">Diagnostic Stratégique (30 min Offertes)</h3>
+          <p data-fr="Échange de 30 minutes sans engagement pour faire le point sur vos priorités, identifier vos leviers de croissance et fixer une feuille de route." data-en="Free 30-minute consultation to analyze bottlenecks, clarify project scope, and establish an actionable execution roadmap.">
+            Échange de 30 minutes sans engagement pour faire le point sur vos priorités, identifier vos leviers de croissance et fixer une feuille de route.
+          </p>
+          <a href="https://calendly.com/domtomconnect/30min" target="_blank" class="service-link">
+            <span data-fr="Réserver sur Calendly" data-en="Book on Calendly">Réserver sur Calendly</span> <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STORYTELLING & COPYWRITING SECTION: CO-PILOTAGE & 1-TO-1 -->
+  <section id="copilotage-story" class="section section-dark" style="background: var(--bg-card); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-label" data-fr="Méthode & Vision" data-en="Methodology & Vision">Méthode & Vision</div>
+      <h2 class="section-title text-center">
+        <span data-fr="Dirigeant, vous étouffez sous l'opérationnel ?" data-en="Executive, overwhelmed by operations?">Dirigeant, vous étouffez sous l'opérationnel ?</span><br>
+        <span class="gradient-text" data-fr="Reprenez le contrôle de votre temps et de votre CA." data-en="Reclaim your time and accelerate revenue.">Reprenez le contrôle de votre temps et de votre CA.</span>
+      </h2>
+      <p class="section-desc text-center" data-fr="Pourquoi les meilleurs projets échouent-ils souvent ? Parce que leurs dirigeants passent 80% de leur temps à gérer des urgences au lieu de vendre et de piloter la vision." data-en="Why do great projects often stall? Because leaders spend 80% of their day firefighting instead of driving sales and leading vision.">
+        Pourquoi les meilleurs projets échouent-ils souvent ? Parce que leurs dirigeants passent 80% de leur temps à gérer des urgences au lieu de vendre et de piloter la vision.
+      </p>
+
+      <div class="story-grid">
+        
+        <!-- Target Clients (Qui nous accompagnons) -->
+        <div class="story-box" style="background: rgba(16, 185, 129, 0.05); border: 1px solid rgba(16, 185, 129, 0.25); border-radius: 16px; padding: 32px;">
+          <h3 style="color: var(--accent-mint); font-size: 1.25rem; font-weight: 700; margin-bottom: 16px; display: flex; align-items: center; gap: 10px;">
+            <i class="fa-solid fa-circle-check"></i> <span data-fr="Pour QUI est le Co-Pilotage & 1-to-1 ?" data-en="WHO is Co-Piloting & 1-on-1 for?">Pour QUI est le Co-Pilotage & 1-to-1 ?</span>
+          </h3>
+          <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 14px; font-size: 0.95rem; color: var(--text-secondary);">
+            <li style="display: flex; gap: 10px;"><i class="fa-solid fa-check" style="color: var(--accent-mint); margin-top: 4px;"></i> <span><strong>Dirigeants & Fondateurs d'Entreprises</strong> qui veulent gagner 15h+ par semaine.</span></li>
+            <li style="display: flex; gap: 10px;"><i class="fa-solid fa-check" style="color: var(--accent-mint); margin-top: 4px;"></i> <span><strong>Entrepreneurs ambitieux</strong> ayant besoin d'un bras droit opérationnel pour structurer et lancer un projet de A à Z.</span></li>
+            <li style="display: flex; gap: 10px;"><i class="fa-solid fa-check" style="color: var(--accent-mint); margin-top: 4px;"></i> <span><strong>Décideurs sous contrainte de temps</strong> recherchant des résultats concrets et un suivi individuel sans langue de bois.</span></li>
+          </ul>
+        </div>
+
+        <!-- Excluded Clients (Qui nous refusons) -->
+        <div class="story-box" style="background: rgba(239, 68, 68, 0.05); border: 1px solid rgba(239, 68, 68, 0.25); border-radius: 16px; padding: 32px;">
+          <h3 style="color: #ef4444; font-size: 1.25rem; font-weight: 700; margin-bottom: 16px; display: flex; align-items: center; gap: 10px;">
+            <i class="fa-solid fa-circle-xmark"></i> <span data-fr="Pour qui ce n'est PAS fait ?" data-en="WHO is this NOT for?">Pour qui ce n'est PAS fait ?</span>
+          </h3>
+          <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 14px; font-size: 0.95rem; color: var(--text-secondary);">
+            <li style="display: flex; gap: 10px;"><i class="fa-solid fa-xmark" style="color: #ef4444; margin-top: 4px;"></i> <span>Ceux qui cherchent des "recettes magiques" sans s'investir dans leur propre succès.</span></li>
+            <li style="display: flex; gap: 10px;"><i class="fa-solid fa-xmark" style="color: #ef4444; margin-top: 4px;"></i> <span>Les personnes indécises qui ne sont pas prêtes à passer à l'action immédiatement.</span></li>
+            <li style="display: flex; gap: 10px;"><i class="fa-solid fa-xmark" style="color: #ef4444; margin-top: 4px;"></i> <span>Les structures refusant de déléguer l'opérationnel et le pilotage technique.</span></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Application CTA Box -->
+      <div style="margin-top: 48px; text-align: center; background: linear-gradient(135deg, rgba(16, 185, 129, 0.12) 0%, rgba(4, 8, 15, 0.6) 100%); border: 1px solid var(--border); border-radius: 20px; padding: 40px;">
+        <h3 style="font-size: 1.6rem; font-weight: 800; margin-bottom: 12px;" data-fr="Prêt à co-piloter votre croissance ?" data-en="Ready to co-pilot your business growth?">Prêt à co-piloter votre croissance ?</h3>
+        <p style="color: var(--text-secondary); max-width: 680px; margin: 0 auto 24px auto;" data-fr="Chaque accompagnement 1-to-1 et Co-Pilotage est strictement personnalisé sur devis. Réservez votre diagnostic gratuit de 30 minutes ou envoyez votre candidature directement." data-en="All 1-on-1 mentorship and Co-Piloting engagements are tailored on a custom quote basis. Book a 30-min free call or submit your inquiry below.">
+          Chaque accompagnement 1-to-1 et Co-Pilotage est strictement personnalisé sur devis. Réservez votre diagnostic gratuit de 30 minutes ou envoyez votre candidature directement.
+        </p>
+        <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
+          <a href="tremplin.html" class="btn btn-primary">
+            <i class="fa-solid fa-rocket"></i>
+            <span data-fr="Programme Tremplin (1 An)" data-en="Tremplin Program (1 Year)">Programme Tremplin (1 An)</span>
+          </a>
+          <a href="copilotage.html" class="btn btn-secondary">
+            <i class="fa-solid fa-handshake-angle"></i>
+            <span data-fr="Découvrir le Co-Pilotage" data-en="Explore Co-Piloting">Découvrir le Co-Pilotage</span>
+          </a>
+          <a href="one-on-one.html" class="btn btn-secondary">
+            <i class="fa-solid fa-user-gear"></i>
+            <span data-fr="Accompagnement 1-to-1" data-en="1-on-1 Mentorship">Accompagnement 1-to-1</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CASE STUDY & REAL PROJECTS SHOWCASE -->
+  <section id="project" class="section">
+    <div class="container">
+      <div class="section-label" data-fr="Preuve d'Exécution & Projets Client" data-en="Live Client Projects">Preuve d'Exécution & Projets Client</div>
+      <h2 class="section-title text-center"><span data-fr="Réalisations &" data-en="Projects &">Réalisations &</span> <span class="gradient-text" data-fr="Projets Récents" data-en="Recent Work">Projets Récents</span></h2>
+      <p class="section-desc text-center" data-fr="De la création d'écosystèmes complets (DomTom Connect, DayColis) aux refontes web et stratégies média pour entreprises et associations." data-en="From building digital products (DomTom Connect, DayColis) to web redesigns and media strategies for clients.">
+        De la création d'écosystèmes complets (DomTom Connect, DayColis) aux refontes web et stratégies média pour entreprises et associations.
+      </p>
+
+      <!-- MAIN CASE STUDY CARD: DOMTOM CONNECT -->
+      <div class="project-hero-card">
+        <div class="project-card-content">
+          <div class="project-logo-area">
+            <div class="dtc-logo">
+              <i class="fa-solid fa-network-wired"></i>
+            </div>
+            <div class="project-meta">
+              <h3>DomTom Connect</h3>
+              <span class="project-badge" data-fr="App Mobile v2.0 | Live" data-en="Mobile App v2.0 | Live">App Mobile v2.0 | Live</span>
+            </div>
+          </div>
+          <p class="project-desc" data-fr="DomTom Connect illustre mes compétences de Chef de projet : gestion du développement mobile (<strong>DTC Pulse</strong>), refonte des interfaces web, structuration de l'offre commerciale et animation multi-canaux." data-en="DomTom Connect demonstrates my project management capabilities: coordinating <strong>DTC Pulse</strong> mobile app dev, web UI redesign, commercial offer structuring, and multi-channel leadership.">
+            DomTom Connect illustre mes compétences de Chef de projet : gestion du développement mobile (<strong>DTC Pulse</strong>), refonte des interfaces web, structuration de l'offre commerciale et animation multi-canaux.
+          </p>
+          <div class="project-pillars">
+            <div class="pillar">
+              <div class="pillar-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+              <h4 data-fr="App Mobile DTC Pulse v2.0" data-en="DTC Pulse App v2.0">App Mobile DTC Pulse v2.0</h4>
+              <p data-fr="Cadrage et lancement de l'app (fil d'actualité, messagerie, réseau)." data-en="Scoping and release of app v2.0 (business feed, messaging, networking).">Cadrage et lancement de l'app (fil d'actualité, messagerie, réseau).</p>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon"><i class="fa-solid fa-laptop-code"></i></div>
+              <h4 data-fr="Refonte Web & Solutions SaaS" data-en="Web Redesign & SaaS Solutions">Refonte Web & Solutions SaaS</h4>
+              <p data-fr="Conception et refonte d'interfaces pour entreprises de services et partenaires." data-en="Designing and redesigning web interfaces for service businesses and partners.">Conception et refonte d'interfaces pour entreprises de services et partenaires.</p>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon"><i class="fa-solid fa-bullseye"></i></div>
+              <h4 data-fr="Prospection & Acquisition B2B" data-en="B2B Prospection & Sales">Prospection & Acquisition B2B</h4>
+              <p data-fr="Mise en place de vitrines d'experts et tunnels de diagnostic stratégique." data-en="Creating provider showcases and assessment funnels to generate B2B leads.">Mise en place de vitrines d'experts et tunnels de diagnostic stratégique.</p>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon"><i class="fa-solid fa-users"></i></div>
+              <h4 data-fr="Community Management & Média" data-en="Community Management & Media">Community Management & Média</h4>
+              <p data-fr="Animation de la communauté, chaîne YouTube, Podcast Insulink et réseaux sociaux." data-en="Scaling YouTube channel, Insulink Podcast, and social media presence.">Animation de la communauté, chaîne YouTube, Podcast Insulink et réseaux sociaux.</p>
+            </div>
+          </div>
+          <div class="project-links">
+            <a href="https://domtomconnect.com/domtom-connect" target="_blank" class="btn btn-primary">
+              <i class="fa-solid fa-globe"></i>
+              <span data-fr="Voir la Vitrine DomTom Connect" data-en="View DomTom Connect">Voir la Vitrine DomTom Connect</span>
+            </a>
+            <a href="https://domtomconnect.com/application" target="_blank" class="btn btn-ghost">
+              <i class="fa-solid fa-mobile-screen"></i>
+              <span data-fr="Télécharger DTC Pulse" data-en="Download DTC Pulse">Télécharger DTC Pulse</span>
+            </a>
+          </div>
+        </div>
+        <div class="project-card-visual">
+          <div class="mockup-wrapper">
+            <div class="mockup-phone">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <div class="app-ui">
+                  <div class="app-header">
+                    <div class="app-logo-sm"><i class="fa-solid fa-network-wired"></i> DTC Pulse</div>
+                    <i class="fa-solid fa-bell"></i>
+                  </div>
+                  <div class="app-feed">
+                    <div class="feed-post">
+                      <div class="feed-header">
+                        <div class="post-avatar">LV</div>
+                        <div class="post-meta-app">
+                          <span class="post-name">Loïc Villeronce</span>
+                          <span class="post-tag">Chef de Projet & Business Dev</span>
+                        </div>
+                      </div>
+                      <div class="post-text">Pilotage de projets digitaux, refonte web et prospection B2B, de l'idée au terrain.</div>
+                      <div class="post-actions">
+                        <span><i class="fa-solid fa-heart"></i> 142</span>
+                        <span><i class="fa-solid fa-comment"></i> 28</span>
+                      </div>
+                    </div>
+                    <div class="feed-post">
+                      <div class="feed-header">
+                        <div class="post-avatar">DTC</div>
+                        <div class="post-meta-app">
+                          <span class="post-name">DomTom Connect</span>
+                          <span class="post-tag">Réseau Officiel</span>
+                        </div>
+                      </div>
+                      <div class="post-text">Application DTC Pulse v2.0 disponible pour connecter les décideurs et opportunités !</div>
+                      <div class="post-actions">
+                        <span><i class="fa-solid fa-heart"></i> 98</span>
+                        <span><i class="fa-solid fa-comment"></i> 14</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="app-nav-bar">
+                    <i class="fa-solid fa-house"></i>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <i class="fa-solid fa-plus-circle app-nav-add"></i>
+                    <i class="fa-solid fa-comments"></i>
+                    <i class="fa-solid fa-user"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mockup-glow"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECONDARY REAL PROJECTS GRID (DAYCOLIS WITH INTERACTIVE POSTER TRIGGER, CINÉ CASCADE, GROUPE SGS, ASSOCIATION CERF) -->
+      <div class="projects-grid">
+
+        <!-- DayColis Card -->
+        <div class="project-grid-card project-card-featured">
+          <div class="project-grid-header">
+            <div class="project-grid-icon">
+              <i class="fa-solid fa-box"></i>
+            </div>
+            <div class="project-grid-title">
+              <h4>DayColis — Conciergerie Colis</h4>
+              <span class="project-grid-tag" data-fr="Co-Fondateur | Branding & Offre" data-en="Co-Founder | Branding & Offers">Co-Fondateur | Branding & Offre</span>
+            </div>
+          </div>
+          <p class="project-grid-desc" data-fr="Co-structuration de la marque et lancement de la conciergerie de colis entre voisins : création du <strong>Logo Officiel DayColis</strong>, design de l'<strong>Affiche Publicitaire HD</strong> et définition de la stratégie commerciale." data-en="Co-structuring package concierge brand: designing official <strong>DayColis Logo</strong>, print poster collaterals, and defining commercial pricing model.">
+            Co-structuration de la marque et lancement de la conciergerie de colis entre voisins : création du <strong>Logo Officiel DayColis</strong>, design de l'<strong>Affiche Publicitaire HD</strong> et définition de la stratégie commerciale.
+          </p>
+          <div class="project-grid-footer">
+            <div class="project-tech-tags">
+              <span class="tech-pill"><i class="fa-solid fa-paint-brush"></i> Branding</span>
+              <span class="tech-pill"><i class="fa-solid fa-lightbulb"></i> Stratégie Commerciale</span>
+              <span class="tech-pill"><i class="fa-solid fa-handshake"></i> Co-Fondation</span>
+            </div>
+            <div class="project-grid-links">
+              <a href="https://drive.google.com/file/d/1_dkG4naLj_fZWYiT90RHWM-YVcjf1dnK/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="service-link service-link-highlight" title="Consulter l'affiche officielle DayColis sur Google Drive">
+                <i class="fa-solid fa-file-pdf"></i> <span data-fr="Consulter l'Affiche (Google Drive)" data-en="View Poster (Google Drive)">Consulter l'Affiche (Google Drive)</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ciné Cascade Card -->
+        <div class="project-grid-card">
+          <div class="project-grid-header">
+            <div class="project-grid-icon">
+              <i class="fa-solid fa-film"></i>
+            </div>
+            <div class="project-grid-title">
+              <h4>Ciné Cascade</h4>
+              <span class="project-grid-tag" data-fr="Refonte Web, Articles & Montage Vidéo" data-en="Web Redesign, Articles & Video Editing">Refonte Web, Articles & Montage Vidéo</span>
+            </div>
+          </div>
+          <p class="project-grid-desc" data-fr="Refonte du site vitrine de Ciné Cascade (spécialiste cascades & action cinéma), réalisation d'interviews exclusives et montage de reels vidéo Instagram dynamiques." data-en="Complete web redesign for Ciné Cascade (movie stunt specialists), exclusive interview production, and dynamic Instagram reel video editing.">
+            Refonte du site vitrine de Ciné Cascade (spécialiste cascades & action cinéma), réalisation d'interviews exclusives et montage de reels vidéo Instagram dynamiques.
+          </p>
+          <div class="project-grid-footer">
+            <div class="project-tech-tags">
+              <span class="tech-pill">Refonte Site Web</span>
+              <span class="tech-pill">Montage Vidéo Reel</span>
+              <span class="tech-pill">Interview & Articles</span>
+            </div>
+            <div class="project-grid-links">
+              <a href="https://cinecascade.com/" target="_blank" class="service-link" title="Site Web Ciné Cascade">
+                <span>Site Web</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <a href="https://www.instagram.com/cinecascade/reel/CtRco9NtXCT/" target="_blank" class="service-link service-link-highlight" title="Voir l'Interview Reel Instagram">
+                <i class="fa-brands fa-instagram"></i> <span data-fr="Voir l'Interview Reel" data-en="Watch Interview Reel">Voir l'Interview Reel</span> <i class="fa-solid fa-play"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Groupe SGS Card -->
+        <div class="project-grid-card">
+          <div class="project-grid-header">
+            <div class="project-grid-icon">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <div class="project-grid-title">
+              <h4>Groupe SGS (Solution GS)</h4>
+              <span class="project-grid-tag" data-fr="Refonte Web B2B & UX" data-en="B2B Web Redesign & UX">Refonte Web B2B & UX</span>
+            </div>
+          </div>
+          <p class="project-grid-desc" data-fr="Refonte ergonomique et technique du site vitrine d'un installateur spécialisé dans les solutions de sécurité pour professionnels (vidéosurveillance, alarme, contrôle d'accès)." data-en="UX & technical redesign of the B2B showcase website for a professional security systems installer.">
+            Refonte ergonomique et technique du site vitrine d'un installateur spécialisé dans les solutions de sécurité pour professionnels (vidéosurveillance, alarme, contrôle d'accès).
+          </p>
+          <div class="project-grid-footer">
+            <div class="project-tech-tags">
+              <span class="tech-pill">Refonte Web</span>
+              <span class="tech-pill">UX/UI</span>
+              <span class="tech-pill">WordPress / Elementor</span>
+            </div>
+            <a href="https://groupesgs.fr/" target="_blank" class="service-link">
+              <span>groupesgs.fr</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Association CERF Card -->
+        <div class="project-grid-card">
+          <div class="project-grid-header">
+            <div class="project-grid-icon">
+              <i class="fa-solid fa-bullhorn"></i>
+            </div>
+            <div class="project-grid-title">
+              <h4>Association CERF</h4>
+              <span class="project-grid-tag" data-fr="Stratégie de Communication & Affiches" data-en="Comms Strategy & Print Design">Stratégie de Communication & Affiches</span>
+            </div>
+          </div>
+          <p class="project-grid-desc" data-fr="Conception de la stratégie de communication globale et création des visuels et affiches officielles pour la Communauté Entraide Réseau France." data-en="Designed the communication strategy and created official print posters and social media assets for Association CERF.">
+            Conception de la stratégie de communication globale et création des visuels et affiches officielles pour la Communauté Entraide Réseau France.
+          </p>
+          <div class="project-grid-footer">
+            <div class="project-tech-tags">
+              <span class="tech-pill">Stratégie Comm</span>
+              <span class="tech-pill">Design Graphique</span>
+              <span class="tech-pill">Affiches & Print</span>
+            </div>
+            <a href="https://www.helloasso.com/associations/cerf-communaute-entraide-reseau-france" target="_blank" class="service-link">
+              <span>HelloAsso CERF</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ECOSYSTEM -->
+  <section id="ecosystem" class="section section-dark">
+    <div class="container">
+      <div class="section-label" data-fr="Écosystème Média" data-en="Media Ecosystem">Écosystème Média</div>
+      <h2 class="section-title text-center">Présence & <span class="gradient-text" data-fr="Canaux" data-en="Channels">Canaux</span></h2>
+      <p class="section-desc text-center" data-fr="Suivez mes contenus et interventions sur l'ensemble de nos canaux." data-en="Explore content, podcasts, and business updates across official channels.">
+        Suivez mes contenus et interventions sur l'ensemble de nos canaux.
+      </p>
+      <div class="ecosystem-grid">
+        <a href="https://www.youtube.com/@DomtomConnect" target="_blank" class="eco-card eco-youtube">
+          <i class="fa-brands fa-youtube"></i>
+          <div class="eco-info"><h4>Chaîne YouTube</h4><p data-fr="Interviews & Structuration Business" data-en="Business Interviews & Strategy">Interviews & Structuration Business</p></div>
+          <i class="fa-solid fa-arrow-up-right-from-square eco-arrow"></i>
+        </a>
+        <a href="https://open.spotify.com/show/4REy0kZf4NwSXKjkjJkWrH" target="_blank" class="eco-card eco-spotify">
+          <i class="fa-brands fa-spotify"></i>
+          <div class="eco-info"><h4>Podcast Insulink</h4><p data-fr="Récits d'entrepreneurs & parcours" data-en="Founder Stories & Podcasts">Récits d'entrepreneurs & parcours</p></div>
+          <i class="fa-solid fa-arrow-up-right-from-square eco-arrow"></i>
+        </a>
+        <a href="https://www.instagram.com/domtomconnect/" target="_blank" class="eco-card eco-instagram">
+          <i class="fa-brands fa-instagram"></i>
+          <div class="eco-info"><h4>Instagram Official</h4><p data-fr="Actualités & Réseau" data-en="Daily Updates & Network">Actualités & Réseau</p></div>
+          <i class="fa-solid fa-arrow-up-right-from-square eco-arrow"></i>
+        </a>
+        <a href="https://www.tiktok.com/@domtomconnect" target="_blank" class="eco-card eco-tiktok">
+          <i class="fa-brands fa-tiktok"></i>
+          <div class="eco-info"><h4>TikTok Official</h4><p data-fr="Conseils rapides & coulisses" data-en="Short business tips">Conseils rapides & coulisses</p></div>
+          <i class="fa-solid fa-arrow-up-right-from-square eco-arrow"></i>
+        </a>
+        <a href="https://domtomconnect.com/domtom-connect" target="_blank" class="eco-card eco-platform">
+          <i class="fa-solid fa-globe"></i>
+          <div class="eco-info"><h4>Vitrine DomTom Connect</h4><p data-fr="Plateforme Web" data-en="Web Hub">Plateforme Web</p></div>
+          <i class="fa-solid fa-arrow-up-right-from-square eco-arrow"></i>
+        </a>
+        <a href="https://domtomconnect.com/application" target="_blank" class="eco-card eco-app">
+          <i class="fa-solid fa-mobile-screen-button"></i>
+          <div class="eco-info"><h4>App Mobile DTC Pulse</h4><p data-fr="Version 2.0" data-en="App Version 2.0">Version 2.0</p></div>
+          <i class="fa-solid fa-arrow-up-right-from-square eco-arrow"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY WORK WITH ME -->
+  <section id="why" class="section">
+    <div class="container">
+      <div class="why-content">
+        <div class="why-left">
+          <div class="section-label" data-fr="Pourquoi Travailler Ensemble" data-en="Why Work With Me">Pourquoi Travailler Ensemble</div>
+          <h2 class="section-title">
+            <span data-fr="Une approche pragmatique pour passer de l'idée au" data-en="A pragmatic approach from vision to">Une approche pragmatique pour passer de l'idée au</span><br>
+            <span class="gradient-text" data-fr="Terrain avec Succès." data-en="Execution.">Terrain avec Succès.</span>
+          </h2>
+          <p class="about-text" data-fr="Chaque projet sous contrainte de temps et de ressources nécessite un pilotage rigoureux, une capacité à trancher les priorités et une vision claire de l'acquisition client." data-en="Projects under tight deadlines and resource constraints require rigorous leadership, clear prioritization, and customer acquisition focus.">
+            Chaque projet sous contrainte de temps et de ressources nécessite un pilotage rigoureux, une capacité à trancher les priorités et une vision claire de l'acquisition client.
+          </p>
+          <p class="about-text" data-fr="J'apporte à votre organisation la structure, la rigueur de gestion de projet et l'expérience du terrain indispensables pour atteindre vos objectifs." data-en="I bring structure, project management discipline, and real-world execution experience to help your organization achieve concrete results.">
+            J'apporte à votre organisation la structure, la rigueur de gestion de projet et l'expérience du terrain indispensables pour atteindre vos objectifs.
+          </p>
+        </div>
+        <div class="why-right">
+          <div class="why-card">
+            <div class="why-icon"><i class="fa-solid fa-bullseye"></i></div>
+            <h4 data-fr="Pragmatique & Orienté Résultats" data-en="Pragmatic & Results Driven">Pragmatique & Orienté Résultats</h4>
+            <p data-fr="Transformation d'objectifs complexes en feuilles de route claires et immédiatement exécutables." data-en="Turning complex goals into clear, actionable roadmaps with measurable milestones.">Transformation d'objectifs complexes en feuilles de route claires et immédiatement exécutables.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon"><i class="fa-solid fa-list-check"></i></div>
+            <h4 data-fr="Gestion sous Contraintes" data-en="Constraint Management">Gestion sous Contraintes</h4>
+            <p data-fr="Maîtrise des délais, allocation optimale des ressources et gestion stricte des priorités." data-en="Managing deadlines, resource allocation, and priority tradeoffs under tight constraints.">Maîtrise des délais, allocation optimale des ressources et gestion stricte des priorités.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon"><i class="fa-solid fa-handshake"></i></div>
+            <h4 data-fr="Vision Business & Prospection B2B" data-en="Business & B2B Sales Focus">Vision Business & Prospection B2B</h4>
+            <p data-fr="Alignement constant du projet avec la rentabilité, la structuration d'offre et la vente." data-en="Aligning project deliverables with monetization, offer structuring, and sales outreach.">Alignement constant du projet avec la rentabilité, la structuration d'offre et la vente.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-dark">
+    <div class="container">
+      <div class="section-label" data-fr="Me Contacter" data-en="Get in Touch">Me Contacter</div>
+      <h2 class="section-title text-center">Discutons de votre <span class="gradient-text" data-fr="projet" data-en="project">projet</span></h2>
+      <p class="section-desc text-center" data-fr="Besoin d'un Co-Pilotage Business, d'un Accompagnement 1-to-1, du Programme Tremplin ou d'une mission TJM (450 €/j) ?" data-en="Need Business Co-Piloting, 1-on-1 Mentorship, the Tremplin Acceleration Program, or day-rate project management (€450/day)?">
+        Besoin d'un Co-Pilotage Business, d'un Accompagnement 1-to-1, du Programme Tremplin ou d'une mission TJM (450 €/j) ?
+      </p>
+      <div class="contact-wrapper">
+        <div class="contact-left">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-calendar-check"></i></div>
+            <div>
+              <h4 data-fr="Diagnostic Stratégique Gratuit" data-en="Free Strategy Call">Diagnostic Stratégique Gratuit</h4>
+              <p data-fr="Session de 30 min sur Calendly pour cadrer votre besoin" data-en="30-min strategy call on Calendly">Session de 30 min sur Calendly pour cadrer votre besoin</p>
+              <a href="https://calendly.com/domtomconnect/30min" target="_blank">calendly.com/domtomconnect/30min</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-brands fa-linkedin"></i></div>
+            <div>
+              <h4>LinkedIn</h4>
+              <p data-fr="Profil professionnel & messages" data-en="Official network & messaging">Profil professionnel & messages</p>
+              <a href="https://www.linkedin.com/in/lo%C3%AFc-villeronce/" target="_blank">linkedin.com/in/loic-villeronce</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-euro-sign"></i></div>
+            <div>
+              <h4 data-fr="Tarif Journalier (TJM)" data-en="Daily Rate">Tarif Journalier (TJM)</h4>
+              <p data-fr="450 € / jour | Disponible Paris & Remote" data-en="€450 / day | Available Paris & Remote">450 € / jour | Disponible Paris & Remote</p>
+              <a href="https://domtomconnect.com/domtom-connect" target="_blank">domtomconnect.com</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right">
+          <form class="contact-form" action="https://formspree.io/f/moeajrar" method="POST" id="contact-form">
+            <input type="hidden" name="_subject" value="Nouveau Message Qualifié — Portfolio Loïc Villeronce">
+            <h3 data-fr="Envoyer un Message (Sur Devis)" data-en="Send a Message (Custom Quote)">Envoyer un Message (Sur Devis)</h3>
+            <div class="form-group">
+              <label for="name" data-fr="Nom & Prénom *" data-en="Full Name *">Nom & Prénom *</label>
+              <input type="text" id="name" name="name" placeholder="Votre nom" required>
+            </div>
+            <div class="form-group">
+              <label for="email" data-fr="Adresse E-mail Pro *" data-en="Business Email *">Adresse E-mail Pro *</label>
+              <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="phone" data-fr="Numéro WhatsApp / Téléphone *" data-en="WhatsApp / Phone *">Numéro WhatsApp / Téléphone *</label>
+              <input type="text" id="phone" name="phone" placeholder="+33 6 12 34 56 78" required>
+            </div>
+            <div class="form-group">
+              <label for="subject" data-fr="Type de mission ou besoin *" data-en="Service / Project Need *">Type de mission ou besoin *</label>
+              <select id="subject" name="subject">
+                <option value="Co-Pilotage Business & Opérationnel" data-fr="Co-Pilotage Business & Opérationnel (Sur Devis)" data-en="Business Co-Piloting & Operations">Co-Pilotage Business & Opérationnel (Sur Devis)</option>
+                <option value="Accompagnement 1-to-1 Sur-Mesure" data-fr="Accompagnement 1-to-1 Sur-Mesure (Sur Devis)" data-en="Tailored 1-on-1 Mentorship">Accompagnement 1-to-1 Sur-Mesure (Sur Devis)</option>
+                <option value="Programme Tremplin (1 An)" data-fr="Programme Tremplin (1 An / Sur Candidature)" data-en="Tremplin Program (1 Year / By Application)">Programme Tremplin (1 An / Sur Candidature)</option>
+                <option value="Mission Chef de Projet Digital / Refonte Web" data-fr="Mission Chef de Projet Digital / Refonte Web (TJM 450 €/j)" data-en="Digital Project Manager / Web Redesign (€450/day)">Mission Chef de Projet Digital / Refonte Web (TJM 450 €/j)</option>
+                <option value="Branding, Logo & Identité Visuelle" data-fr="Branding, Logo & Identité Visuelle (DayColis)" data-en="Branding, Logo & Visual Identity">Branding, Logo & Identité Visuelle (DayColis)</option>
+                <option value="Diagnostic Stratégique 30 min" data-fr="Diagnostic Stratégique (30 min offerte)" data-en="Strategic Assessment (30 min call)">Diagnostic Stratégique (30 min offerte)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="budget" data-fr="Budget d'investissement envisagé (Accompagnement Payant) *" data-en="Target Budget (Paid Engagement) *">Budget d'investissement envisagé (Accompagnement Payant) *</label>
+              <select id="budget" name="budget">
+                <option value="1 000 € à 3 000 €">1 000 € à 3 000 €</option>
+                <option value="3 000 € à 8 000 €">3 000 € à 8 000 €</option>
+                <option value="Plus de 8 000 € / Sur Devis">Plus de 8 000 € / Sur Devis</option>
+                <option value="Moins de 1 000 € (Hors critères)">Moins de 1 000 € (Hors critères)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message" data-fr="Détails de votre demande & objectifs *" data-en="Your Message & Main Goals *">Détails de votre demande & objectifs *</label>
+              <textarea id="message" name="message" rows="4" placeholder="Présentez votre projet, vos freins actuels et vos objectifs..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span data-fr="Envoyer le Message" data-en="Send Message">Envoyer le Message</span>
+            </button>
+            <div id="form-success" class="form-success" style="display:none;">
+              <i class="fa-solid fa-circle-check"></i>
+              <span data-fr="Message bien reçu ! Je vous recontacte sous 24h." data-en="Message received! I will reply within 24h.">Message bien reçu ! Je vous recontacte sous 24h.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="footer-logo"><span class="logo-dot"></span>Loïc Villeronce</div>
+          <p data-fr="Chef de Projet Digital & Business Developer (TJM 450 €/j).<br>Je structure et lance des projets multi-fronts, de l'idée au terrain." data-en="Digital Project Manager & Business Developer (€450/day).<br>Structuring and launching multi-front projects, from vision to execution.">
+            Chef de Projet Digital & Business Developer (TJM 450 €/j).<br>Je structure et lance des projets multi-fronts, de l'idée au terrain.
+          </p>
+          <div class="footer-socials">
+            <a href="https://www.linkedin.com/in/lo%C3%AFc-villeronce/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/domtomconnect/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.youtube.com/@DomtomConnect" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.tiktok.com/@domtomconnect" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-group">
+          <h5 data-fr="Programmes" data-en="Programs">Programmes</h5>
+          <a href="tremplin.html" data-fr="Programme Tremplin (1 An)" data-en="Tremplin Program (1 Year)">Programme Tremplin (1 An)</a>
+          <a href="copilotage.html" data-fr="Co-Pilotage Business" data-en="Co-Piloting">Co-Pilotage Business</a>
+          <a href="one-on-one.html" data-fr="Accompagnement 1-to-1" data-en="1-on-1 Mentorship">Accompagnement 1-to-1</a>
+          <a href="#services" data-fr="Toutes les Offres" data-en="All Services">Toutes les Offres</a>
+        </div>
+        <div class="footer-links-group">
+          <h5 data-fr="Écosystème" data-en="Ecosystem">Écosystème</h5>
+          <a href="https://domtomconnect.com/domtom-connect" target="_blank" data-fr="Vitrine Officielle" data-en="Official Showcase">Vitrine Officielle</a>
+          <a href="https://domtomconnect.com/application" target="_blank" data-fr="App DTC Pulse v2.0" data-en="DTC Pulse App v2.0">App DTC Pulse v2.0</a>
+          <a href="https://calendly.com/domtomconnect/30min" target="_blank" data-fr="Diagnostic (30 min)" data-en="Free Call">Diagnostic (30 min)</a>
+          <a href="https://domtomconnect.com/premium.html" target="_blank" data-fr="Formules Coaching" data-en="Coaching Plans">Formules Coaching</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Loïc Villeronce | Tous droits réservés</p>
+        <p>Propulsé par <a href="https://domtomconnect.com/domtom-connect" target="_blank">DomTom Connect</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

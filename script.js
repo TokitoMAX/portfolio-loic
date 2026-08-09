@@ -1,7 +1,7 @@
-/* ============================
-   LOÏC VILLERONCE — PORTFOLIO
-   script.js
-   ============================ */
+/* =========================================================
+   LOÏC VILLERONCE | PORTFOLIO
+   Interactive Script — Multilingual (FR/EN) & Smooth Navigation
+   ========================================================= */
 
 // ─── NAVBAR SCROLL ───────────────────────────────────────────────────────────
 const navbar = document.getElementById('navbar');
@@ -391,9 +391,9 @@ document.addEventListener('click', (e) => {
   if (trigger) {
     e.preventDefault();
     const imgSrc = trigger.getAttribute('href') || 'assets/daycolis-flyer.png';
-    const title = trigger.getAttribute('title') || 'Affiche Officielle DayColis — Package Concierge';
+    const title = trigger.getAttribute('title') || 'Affiche Officielle DayColis | Package Concierge';
     openImageModal(imgSrc, title);
   }
 });
 
-console.log('%c DomTom Connect Portfolio — Vert, Noir, Blanc ', 'background: #10b981; color: #04080f; padding: 8px 16px; border-radius: 6px; font-weight: bold;');
+console.log('%c DomTom Connect Portfolio | Vert, Noir, Blanc ', 'background: #10b981; color: #04080f; padding: 8px 16px; border-radius: 6px; font-weight: bold;');
